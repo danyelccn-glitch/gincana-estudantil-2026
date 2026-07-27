@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="PREFEITURA.png">
+
+    <title>Gincana SEMED 2026 - Curionópolis</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+
+<div class="admin-container">
+    <h2 style="color: #00ff88; text-shadow: 0 0 10px #00ff88;">GERENCIAR JURADOS - GINCANA 2026</h2>
+
+    <div class="cadastro-box">
+        <input type="text" id="jurado-nome" placeholder="Nome do Jurado (Ex: Jurado 01)">
+        <input type="email" id="jurado-email" placeholder="Email (Ex: jurado01@semed.com)">
+        <input type="password" id="jurado-senha" placeholder="Senha Provisória">
+        <button id="btn-cadastrar-jurado" type="button" class="btn-neon">CADASTRAR ACESSO</button>
+        <table class="tabela-jurados">
+            <thead>
+                <tr>
+                    <th>JURADO</th>
+                    <th>EMAIL</th>
+                    <th>STATUS DE VOTAÇÃO</th>
+                </tr>
+            </thead>
+            <tbody id="tabela-corpo">
+            </tbody>
+        </table>
+    </div>
+
+
+    <footer class="footer-adm">
+        <div class="footer-content">
+            <span class="dev-info">
+                SISTEMA DESENVOLVIDO POR: <strong>DANIEL BARBOSA</strong> | TI PREFEITURA DE CURIONÓPOLIS
+            </span>
+            <div class="marquee-container">
+                <div class="marquee-text">
+                    • 38 ANOS CONSTRUINDO UM NOVO TEMPO • SEMED - SECRETARIA MUNICIPAL DE EDUCAÇÃO • PREFEITA MARIANA
+                    CHAMON • TECNOLOGIA E TRANSPARÊNCIA NA APURAÇÃO • 2026 •
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="admin.js"></script>
+
+    </body>
+
+</html>

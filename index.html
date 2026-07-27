@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="PREFEITURA.png">
+    <title>Gincana SEMED 2026 - Curionópolis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="admin-controls" id="admin-bar">
+        <button class="btn-admin btn-reveal" onclick="toggleReveal()">🔓 LIBERAR RESULTADO</button>
+        <button class="btn-admin btn-reset" onclick="resetVotos()">🔄 RESETAR TUDO</button>
+        <button class="btn-admin" onclick="changeScreen('screen-dashboard')" style="background: #003366;">📺 ABRIR
+            TELÃO</button>
+    </div>
+
+    <header class="header-principal">
+        <div class="logo-box">
+            <h1>GINCANA ESTUDANTIL 2026</h1>
+            <p>SEMED - CURIONÓPOLIS • 38º ANIVERSÁRIO</p>
+        </div>
+        <div id="user-info" class="user-badge hidden">
+            👤 <span id="prof-name"></span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="screen-login" class="active-screen">
+            <div class="card-login">
+                <h2>Acesso Jurado</h2>
+                <div class="input-group">
+                    <input type="text" id="login-user" placeholder="Nome do Professor">
+                    <input type="password" id="login-pass" placeholder="Senha">
+                </div>
+                <button class="btn-acao" onclick="handleLogin()">ACESSAR SISTEMA</button>
+            </div>
+        </section>
+
+        <section id="screen-vote" class="hidden">
+            <div class="form-votacao">
+                <h2>Ficha de Avaliação</h2>
+                <div class="select-group">
+                    <label>Selecione a Escola:</label>
+                    <select id="select-escola"></select>
+                </div>
+                <div id="criteria-inputs" class="grid-criterios"></div>
+                <button class="btn-acao btn-save" onclick="saveVote()">ENVIAR NOTAS</button>
+                <button class="btn-link" onclick="changeScreen('screen-dashboard')">VER RESULTADOS PARCIAIS</button>
+            </div>
+        </section>
+
+        <section id="screen-dashboard" class="hidden">
+            <canvas id="canvas-wait"></canvas>
+
+            <div id="dashboard-grid" class="grid-ranking"></div>
+
+            <div id="waiting-overlay" class="waiting-box">
+                <div class="radar-container">
+                    <h2 class="glow-text">SISTEMA DE APURAÇÃO ATIVO</h2>
+                    <p id="dynamic-status" style="color: #00ff88; font-family: monospace; letter-spacing: 2px;">
+                        MONITORANDO ENTRADA DE DADOS...
+                    </p>
+                </div>
+
+                <div id="status-escolas-grid" class="monitor-grid"></div>
+
+                <div class="progress-container">
+                    <div id="bar-progress" class="bar-fill"></div>
+                </div>
+
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-marquee">
+        <div class="marquee-wrapper">
+            <span class="marquee-text">
+                Apoio: Prefeitura Municipal de Curionópolis - Nossa Gente, Nossa Maior Riqueza &nbsp;&nbsp; •
+                &nbsp;&nbsp;
+                38 Anos Construindo um Novo Tempo &nbsp;&nbsp; • &nbsp;&nbsp; SEMED - Secretaria Municipal de Educação
+                &nbsp;&nbsp; • &nbsp;&nbsp;
+                Prefeita Mariana Chamon &nbsp;&nbsp; • &nbsp;&nbsp; 2026
+            </span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
